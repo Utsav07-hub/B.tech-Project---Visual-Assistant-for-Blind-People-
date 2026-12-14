@@ -1,0 +1,14 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Run YOLOv6 image demo",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/ONNX-YOLOv6-Realsense/YOLOv6/YOLOv6.py",
+            "python": "${workspaceFolder}/.venv/bin/python",
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal"
+        }
+    ]
+}
